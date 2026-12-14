@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/DBNL-canonicity>
+
+
 # Investigating Canonicity with A corpus of Dutch novels 1800-2000
 
 What determines canonicity? Is this purely subjective, or can we partly
